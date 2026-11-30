@@ -55,7 +55,7 @@ Windows and Linux builds are published on this repository's Releases page, never
 To release, set the version in `Sources/DoublEnderCore/VersionFormatting.swift`, write `release-notes/v<version>.md`, merge both to `main`, then tag that commit and push the tag:
 
 ```sh
-git tag v2.6.0x && git push origin v2.6.0x
+git tag v2.6.1x && git push origin v2.6.1x
 ```
 
 `.github/workflows/release.yml` first checks that the tag is the app's version, that the commit is on `main`, and that the notes exist. Then it builds with CI's own jobs and opens a **draft** release with `DoublEnder-Setup.exe`, `DoublEnder-linux-x86_64.tar.gz`, the symbols zip and `SHA256SUMS.txt`. Nothing is public until the draft is published by hand. The guests' files keep the same names in every release, so `https://github.com/sevmorris/DoublEnder-Windows/releases/latest/download/DoublEnder-Setup.exe` always downloads the newest. Each release carries its build's symbols zip (below), since a dump from that build can only be read with them.

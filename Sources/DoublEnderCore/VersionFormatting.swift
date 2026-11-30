@@ -5,7 +5,7 @@ import Foundation
 /// `lr` and `cr` mark Local and Cloud.
 public enum AppInfo {
     public static let name = "DoublEnder"
-    public static let version = "2.6.0x"
+    public static let version = "2.6.1x"
     /// Filename prefix when Settings leaves it empty.
     public static let defaultRecordingPrefix = "DoublEnder"
 }
