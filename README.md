@@ -1,5 +1,7 @@
 # DoublEnder for Windows and Linux
 
+> **Retired on 2026-12-02.** This port is no longer maintained: it gets no further updates or releases, and this repository is archived and kept for reference. There is no Windows or Linux version to replace it. The two unsigned pre-releases, v2.6.0x and v2.6.1x, stay on the Releases page as they are. The app never checks for updates, so an installed copy keeps working as it does now. On a Mac, use [DoublEnder](https://github.com/sevmorris/DoublEnder).
+
 The DoublEnder Local recorder, rebuilt as a Swift package that runs on Windows and Linux. It has the same faceplate and one-button flow as the Mac app. Its crash-recovery sidecar uses the same file format, so a `.pcmrec` file can be recovered on any of the three systems. The Mac app lives in [sevmorris/DoublEnder](https://github.com/sevmorris/DoublEnder); this repository holds only the port.
 
 | | Status |
